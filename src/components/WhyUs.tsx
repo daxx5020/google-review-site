@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Zap, Target, MessageSquare, BarChart3, DollarSign, Headphones as HeadphonesIcon, PenTool, XCircle } from 'lucide-react';
+import { Zap, MessageSquare, BarChart3, Headphones as HeadphonesIcon, PenTool, XCircle } from 'lucide-react';
 
 const features = [
   {
@@ -10,15 +10,6 @@ const features = [
     gradient: 'from-amber-400/10 to-orange-400/5',
     iconColor: 'text-amber-500',
     iconBg: 'bg-amber-50',
-  },
-  {
-    icon: Target,
-    title: 'Personalized Strategy',
-    description: 'No cookie-cutter plans. Every strategy is built around your specific business, market, and goals.',
-    size: 'wide',
-    gradient: 'from-primary-400/10 to-blue-400/5',
-    iconColor: 'text-primary-600',
-    iconBg: 'bg-primary-50',
   },
   {
     icon: MessageSquare,
@@ -37,15 +28,6 @@ const features = [
     gradient: 'from-primary-400/10 to-sky-400/5',
     iconColor: 'text-primary-600',
     iconBg: 'bg-primary-50',
-  },
-  {
-    icon: DollarSign,
-    title: 'Affordable Plans',
-    description: 'Premium service shouldn\'t cost a fortune. Our tiered plans make professional management accessible for any business size.',
-    size: 'normal',
-    gradient: 'from-emerald-400/10 to-green-400/5',
-    iconColor: 'text-emerald-600',
-    iconBg: 'bg-emerald-50',
   },
   {
     icon: HeadphonesIcon,

@@ -4,9 +4,8 @@ import { Menu, X, MapPin } from 'lucide-react';
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'Services', href: '#services' },
+  { label: 'How It Works', href: '#how-it-works' },
   { label: 'Why Us', href: '#why-us' },
-  { label: 'Results', href: '#results' },
-  { label: 'Testimonials', href: '#testimonials' },
   { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ];
